@@ -31,7 +31,7 @@ Each detection follows a repeatable process:
 ```text
 config/          Lab and telemetry configuration
 docs/            Setup, methodology, and detection documentation
-evidence/        Screenshots and supporting detection evidence
+evidence/        Detection validation and conversion evidence
 kql/             Sigma rules converted to KQL
 rules/           Sigma detection rules organised by category
 sample-logs/     Sanitised telemetry samples used for analysis
@@ -39,11 +39,17 @@ sample-logs/     Sanitised telemetry samples used for analysis
 
 ## Current Status
 
-The lab environment and repository structure are currently being established.
+Detection engineering is currently in progress.
 
-Planned first detection:
+### Completed Detections
 
-* User Discovery using `whoami.exe`
+| #  | Detection                        | MITRE ATT&CK                        | Status    |
+| -- | -------------------------------- | ----------------------------------- | --------- |
+| 01 | User Discovery with `whoami.exe` | T1033 — System Owner/User Discovery | Completed |
+
+Detailed write-up:
+
+`docs/detections/01-user-discovery-whoami.md`
 
 ## Technologies
 
@@ -52,8 +58,10 @@ Planned first detection:
 * Sigma
 * Sigma CLI
 * KQL
+* Microsoft XDR processing pipeline
 * MITRE ATT&CK
 * Git
+* Kali Linux
 
 ## Disclaimer
 

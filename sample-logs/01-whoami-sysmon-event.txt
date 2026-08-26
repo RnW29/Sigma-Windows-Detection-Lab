@@ -1,0 +1,25 @@
+Sysmon Event ID 1 - Process Create
+
+RuleName: -
+UtcTime: 2026-08-24 09:00:54.531
+ProcessGuid: {REDACTED}
+ProcessId: 16888
+Image: C:\Windows\System32\whoami.exe
+FileVersion: 10.0.26100.1882
+Description: whoami - displays logged on user information
+Product: Microsoft Windows Operating System
+Company: Microsoft Corporation
+OriginalFileName: whoami.exe
+CommandLine: "C:\Windows\system32\whoami.exe"
+CurrentDirectory: C:\WINDOWS\system32\
+User: LABHOST\LabUser
+LogonGuid: {REDACTED}
+LogonId: REDACTED
+TerminalSessionId: 14
+IntegrityLevel: High
+Hashes: SHA256=23240EF9F8B0A9A324110B1C2331DE31DC1B0E08F5359CB707E51A939AF56CD3
+ParentProcessGuid: {REDACTED}
+ParentProcessId: 13352
+ParentImage: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ParentCommandLine: "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"
+ParentUser: LABHOST\LabUser
