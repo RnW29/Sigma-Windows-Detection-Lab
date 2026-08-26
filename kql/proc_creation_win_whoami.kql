@@ -1,0 +1,2 @@
+DeviceProcessEvents
+| where FolderPath endswith "\\whoami.exe" or ProcessVersionInfoOriginalFileName =~ "whoami.exe"
